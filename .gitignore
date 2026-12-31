@@ -1,0 +1,14 @@
+# Local machine configuration and session secrets
+shiji.config.json
+bridge-session.json
+bridge-*.log
+
+# User media metadata and application caches
+.shiji-library.json
+.shiji-*/
+.chrome-api-test/
+*.tmp
+
+# Future downloaded conversion tools
+tools/ffmpeg.exe
+

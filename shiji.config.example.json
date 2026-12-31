@@ -1,0 +1,9 @@
+{
+  "rootFolder": "示例资料库",
+  "port": 47123,
+  "minFileSize": {
+    "value": 1024,
+    "unit": "KB"
+  }
+}
+
